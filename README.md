@@ -32,6 +32,17 @@ ml-fundamentals-lab/
 
 ---
 
+## Topics Covered
+
+- **Feature Scaling** (`src/feature_scaling.py`, `src/scaling_comparison.py`): Normalizing and standardizing numerical features using manual formulas, `MinMaxScaler`, and `StandardScaler` so features on different scales contribute fairly to models.
+- **Text Vectorization & Spam Classification** (`src/vectorization_demo.py`, `src/spam_classification.py`, `src/spam_classification_v2.py`): Converting raw text messages into numerical vectors and training classifiers to distinguish spam from legitimate messages.
+- **Supervised Classification & Model Comparison** (`src/customer_classification.py`, `src/algorithm_comparison.py`): Building classification workflows on tabular data and comparing how different ML algorithms perform on the same problem.
+- **Cross-Validation & Hyperparameter Tuning** (`src/cross_validation_demo.py`, `src/grid_search_demo.py`): Evaluating model generalization across multiple data splits with K-fold cross-validation and searching for optimal hyperparameters using `GridSearchCV`.
+- **Unsupervised Learning (K-Means & PCA)** (`src/kmeans_clustering.py`, `src/pca_demo.py`): Discovering patterns without labels by grouping similar data points with K-Means clustering and reducing feature dimensions with Principal Component Analysis (PCA).
+- **End-to-End ML & Model Deployment** (`customer-churn-prediction-system/`): Building a complete pipeline from synthetic data generation, preprocessing, tuning, and model persistence (`joblib`) to batch CSV inference and serving live predictions via a FastAPI REST API.
+
+---
+
 ## Setup & Environment
 
 ### Windows Quick Start
