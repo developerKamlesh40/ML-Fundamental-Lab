@@ -1,0 +1,6 @@
+Age,Tenure,MonthlyCharges,SupportCalls,Contract,InternetService,Churn_Prediction,Churn_Probability,Status
+35,6,1500,7,Monthly,Fiber,1,0.741,Churn
+45,60,500,1,Yearly,DSL,0,0.162,Stay
+28,3,1800,9,Monthly,Fiber,1,0.798,Churn
+52,48,800,2,Yearly,DSL,0,0.244,Stay
+22,2,1900,8,Monthly,Fiber,1,0.798,Churn

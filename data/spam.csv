@@ -1,0 +1,11 @@
+message,label
+"Win a free iPhone now",spam
+"Claim your lottery prize",spam
+"Congratulations you won money",spam
+"Free entry into lucky draw",spam
+"Meeting scheduled for tomorrow",not_spam
+"Please send the project report",not_spam
+"Your interview is confirmed",not_spam
+"Let's discuss the project today",not_spam
+"Win cash rewards now",spam
+"Please review the attached document",not_spam
